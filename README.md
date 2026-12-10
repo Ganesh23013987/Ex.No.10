@@ -114,6 +114,40 @@ Engaging, easy-to-read report that explains how solar panels work using school r
 
 ---
 
+# Prompt Iteration
+
+| Iteration | Prompt Improvement | Expected Improvement |
+|---|---|---|
+| 1 | Basic prompt | General content generation |
+| 2 | Added Query Decomposition | Better organization |
+| 3 | Added Fact Check List | Improved factual reliability |
+| 4 | Added Semantic Filtering | More relevant information |
+| 5 | Added Answer Engineering | Better formatting and clarity |
+| 6 | Added Decision Making | Better topic selection |
+| 7 | Added Tail Generation | Logical content continuation |
+| 8 | Added Menu Actions | Multiple content choices |
+
+# Evaluation Criteria
+
+| Criteria | Business Report on Market Trends | Educational Report on Renewable Energy |
+|---|---|---|
+| **Coherence** | High – Clear structure with sections such as introduction, trends, and recommendations. | High – Well-organized flow from explanations to examples and summary. |
+| **Creativity** | Medium – Analytical content with useful business insights. | High – Uses relatable examples to explain technical concepts. |
+| **Accuracy** | Requires verification – Market statistics and economic claims must be checked against reliable sources. | High when based on established scientific principles and verified information. |
+| **Tone and Style** | Formal and professional. | Educational, friendly, and accessible to students. |
+| **Use of Prompts** | Demonstrates query decomposition, fact checking, semantic filtering, and answer engineering. | Demonstrates decision making, tail generation, semantic filtering, and answer engineering. |
+| **Prompt Effectiveness** | Improves report structure, relevance, and professional presentation. | Improves clarity, readability, and audience engagement. |
+
+# Ethical Considerations
+
+- Verify AI-generated information using reliable sources.
+- Avoid presenting false or misleading information.
+- Respect copyright and intellectual property.
+- Avoid sharing personal or confidential information.
+- Disclose AI assistance when required.
+- Review generated content before publishing.
+- Use AI responsibly and ethically.
+
 # Evaluation Criteria
 
 | Criteria | Business Report on Market Trends | Educational Report on Renewable Energy |
