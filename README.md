@@ -113,6 +113,35 @@ Engaging, easy-to-read report that explains how solar panels work using school r
 
 ---
 
+## Prompt Iteration
+
+| Iteration | Prompt Improvement | Expected Improvement |
+|---|---|---|
+| 1 | Basic prompt | General content generation |
+| 2 | Added query decomposition | Better organization |
+| 3 | Added fact checklist | Improved factual reliability |
+| 4 | Added semantic filtering | More relevant content |
+| 5 | Added answer engineering | Better formatting and clarity |
+
+## Evaluation Criteria
+
+| Criteria | Description |
+|---|---|
+| Coherence | Logical flow and clear structure |
+| Creativity | Originality and engaging content |
+| Accuracy | Correct and verifiable information |
+| Tone and Style | Suitable language for the target audience |
+| Prompt Usage | Effective application of prompt patterns |
+| Prompt Effectiveness | Improvement in output quality after iteration |
+
+## Ethical Considerations
+- Verify AI-generated information using reliable sources.
+- Avoid presenting false or misleading information.
+- Respect copyright and intellectual property.
+- Avoid sharing personal or confidential information.
+- Disclose AI assistance when required.
+- Use AI responsibly and review generated content before publishing.
+  
 # Evaluation Criteria
 
 | Criteria | Business Report on Market Trends | Educational Report on Renewable Energy |
