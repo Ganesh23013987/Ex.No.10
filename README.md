@@ -112,54 +112,43 @@ Write an educational report on renewable energy aimed at high school students. U
 
 Engaging, easy-to-read report that explains how solar panels work using school rooftop examples, and how wind turbines help power towns. Ends with a student-friendly summary encouraging clean energy awareness.
 
----
+## Prompt Iteration
 
-# Prompt Iteration
-
-| Iteration | Prompt Improvement | Expected Improvement |
+| Iteration | Prompt Pattern Used | Improvement in Output |
 |---|---|---|
-| 1 | Basic prompt | General content generation |
-| 2 | Added Query Decomposition | Better organization |
-| 3 | Added Fact Check List | Improved factual reliability |
-| 4 | Added Semantic Filtering | More relevant information |
-| 5 | Added Answer Engineering | Better formatting and clarity |
-| 6 | Added Decision Making | Better topic selection |
-| 7 | Added Tail Generation | Logical content continuation |
-| 8 | Added Menu Actions | Multiple content choices |
+| 1 | Basic Prompt | Generates general content about the topic. |
+| 2 | Query Decomposition | Divides the topic into smaller sections for better organization. |
+| 3 | Fact Check List | Encourages factual information and verification. |
+| 4 | Decision Making | Helps select a suitable topic or focus. |
+| 5 | Tail Generation | Extends the content with relevant details. |
+| 6 | Semantic Filtering | Keeps information relevant to the target audience and purpose. |
+| 7 | Answer Engineering | Improves formatting using headings, bullet points, and summaries. |
+| 8 | Menu Actions | Provides different content choices and approaches. |
 
-# Evaluation Criteria
+## Evaluation Criteria
 
 | Criteria | Business Report on Market Trends | Educational Report on Renewable Energy |
 |---|---|---|
-| **Coherence** | High – Clear structure with sections such as introduction, trends, and recommendations. | High – Well-organized flow from explanations to examples and summary. |
-| **Creativity** | Medium – Analytical content with useful business insights. | High – Uses relatable examples to explain technical concepts. |
-| **Accuracy** | Requires verification – Market statistics and economic claims must be checked against reliable sources. | High when based on established scientific principles and verified information. |
-| **Tone and Style** | Formal and professional. | Educational, friendly, and accessible to students. |
-| **Use of Prompts** | Demonstrates query decomposition, fact checking, semantic filtering, and answer engineering. | Demonstrates decision making, tail generation, semantic filtering, and answer engineering. |
-| **Prompt Effectiveness** | Improves report structure, relevance, and professional presentation. | Improves clarity, readability, and audience engagement. |
+| Coherence | Clear organization of market trends and business insights. | Logical explanation of renewable energy concepts. |
+| Creativity | Includes industry examples and business insights. | Uses relatable examples to explain concepts. |
+| Accuracy | Market data and statistics should be verified. | Scientific facts should be checked with reliable sources. |
+| Tone and Style | Formal and professional. | Friendly and easy to understand. |
+| Structure | Uses headings, sections, and bullet points. | Uses short paragraphs, headings, and a summary. |
+| Prompt Effectiveness | Improves report depth, relevance, and presentation. | Improves clarity, readability, and understanding. |
 
-# Ethical Considerations
+## Ethical Considerations
 
-- Verify AI-generated information using reliable sources.
-- Avoid presenting false or misleading information.
-- Respect copyright and intellectual property.
-- Avoid sharing personal or confidential information.
-- Disclose AI assistance when required.
-- Review generated content before publishing.
-- Use AI responsibly and ethically.
+1. **Accuracy:** Verify facts, statistics, and information before using AI-generated content.
+2. **Originality:** Avoid copying content without proper acknowledgment.
+3. **Privacy:** Do not share personal or confidential information in prompts.
+4. **Fairness:** Avoid biased or misleading information.
+5. **Transparency:** Disclose AI assistance when required.
+6. **Responsibility:** Review and correct AI-generated content before submission.
+7. **Copyright:** Respect the copyrights of original content and sources.
 
-# Evaluation Criteria
+## Conclusion
 
-| Criteria | Business Report on Market Trends | Educational Report on Renewable Energy |
-|---|---|---|
-| **Coherence** | High – Clear structure with sections like introduction, trends, and insights. | High – Well-organized flow from explanation to examples to conclusion. |
-| **Creativity** | Medium – Analytical content with strategic insights. | Medium – Uses relatable examples to make technical concepts engaging. |
-| **Accuracy** | High – Includes real data, statistics, and references. | High – Factual and aligned with scientific principles. |
-| **Tone and Style** | Formal and professional. | Educational, friendly, and accessible for students. |
-| **Use of Prompts** | Clear progression from basic to advanced prompting techniques. | Demonstrates semantic filtering, decision-making, and tailoring. |
-| **Prompt Effectiveness** | Shows improved depth, specificity, and tone control with each version. | Prompts evolve from general to highly tailored educational content. |
-
----
+Prompt patterns such as query decomposition, decision-making, semantic filtering, and answer engineering help generate well-structured and relevant content. This experiment demonstrates how effective prompts improve the quality, clarity, and presentation of AI-generated reports.
 
 # Conclusion
 
